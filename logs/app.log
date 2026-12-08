@@ -1,0 +1,174 @@
+2026-12-08 09:42:37 - my_app.FetchWiki - INFO - Initializing Chrome WebDriver
+2026-12-08 09:42:39 - my_app.FetchWiki - INFO - Chrome WebDriver initialized successfully
+2026-12-08 09:42:39 - my_app.FetchWiki - INFO - Opening URL: https://en.wikipedia.org/wiki/Netflix
+2026-12-08 09:42:45 - my_app.FetchWiki - INFO - HTML source extracted successfully
+2026-12-08 09:42:46 - my_app.FetchWiki - INFO - Scraping completed successfully. Extracted 86759 characters.
+2026-12-08 09:42:49 - my_app.FetchWiki - INFO - Chrome WebDriver closed
+2026-12-08 09:42:49 - my_app.FetchWiki - INFO - saving the content in text file
+2026-12-08 09:42:49 - my_app.FetchWiki - INFO - content saved successfully at knowledge_base/scraped_content.txt
+2026-12-08 09:42:49 - my_app.Process - INFO - Starting content cleaning for file knowledge_base/scraped_content.txt
+2026-12-08 09:42:49 - my_app.Process - INFO - File read successfully | total characters: 86759
+2026-12-08 09:42:49 - my_app.Process - INFO - Content cleaning completed | total Characters removed: 5859
+2026-12-08 09:42:49 - my_app.Process - INFO - Processed content saved successfully at knowledge_base/scraped_content.txt
+2026-12-08 09:42:49 - my_app.VectorStore - INFO - Initializing embedding model
+2026-12-08 09:43:24 - my_app.VectorStore - INFO - Embedding model loaded successfully
+2026-12-08 09:43:24 - my_app.VectorStore - INFO - Initializing Chroma vector database
+2026-12-08 09:43:25 - my_app.VectorStore - INFO - Vector database initialized. Collection: wiki_article
+2026-12-08 09:43:25 - my_app.VectorStore - INFO - Found 314 existing documents. Deleting them.
+2026-12-08 09:43:25 - my_app.VectorStore - INFO - Deletion completed. Remaining documents: 0
+2026-12-08 09:43:25 - my_app.VectorStore - INFO - Starting document chunking. Reading file: knowledge_base/scraped_content.txt
+2026-12-08 09:43:25 - my_app.VectorStore - INFO - File read successfully. Total characters: 80900
+2026-12-08 09:43:25 - my_app.VectorStore - INFO - Chunking completed successfully. Total documents: 157
+2026-12-08 09:43:25 - my_app.VectorStore - INFO - Adding documents to Chroma vector database
+2026-12-08 09:43:29 - my_app.VectorStore - INFO - Documents added successfully | total documents in databse: 157
+2026-12-08 09:43:45 - my_app.DocRetrieval - INFO - Fething relevant documents for query: what is netflix
+2026-12-08 09:43:45 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:43:45 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:43:45 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:43:45 - my_app.LLMCall - INFO - fetching google api key from environment variable
+2026-12-08 09:43:45 - my_app.LLMCall - INFO - api key: AQ.Ab8RN6J*** fetched
+2026-12-08 09:43:45 - my_app.LLMCall - INFO - initializing google LLM
+2026-12-08 09:43:45 - my_app.LLMCall - INFO - prompting google LLM
+2026-12-08 09:43:47 - my_app.LLMCall - INFO - response received successfully from gemini-3.5-flash-lite
+2026-12-08 09:44:37 - my_app.DocRetrieval - INFO - Fething relevant documents for query: How does netflix make money, what is the business model of netflix 
+2026-12-08 09:44:37 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:44:37 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:44:37 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:44:37 - my_app.LLMCall - INFO - initializing google LLM
+2026-12-08 09:44:37 - my_app.LLMCall - INFO - prompting google LLM
+2026-12-08 09:44:47 - my_app.LLMCall - INFO - response received successfully from gemini-3.5-flash-lite
+2026-12-08 09:45:40 - my_app.DocRetrieval - INFO - Fething relevant documents for query: in which countries netflix is not very profitable
+2026-12-08 09:45:40 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:45:40 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:45:40 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:45:40 - my_app.LLMCall - INFO - initializing google LLM
+2026-12-08 09:45:41 - my_app.LLMCall - INFO - prompting google LLM
+2026-12-08 09:45:47 - my_app.LLMCall - INFO - response received successfully from gemini-3.5-flash-lite
+2026-12-08 09:46:05 - my_app.DocRetrieval - INFO - Fething relevant documents for query: how did netflix company started
+2026-12-08 09:46:05 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:46:05 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:46:05 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:46:05 - my_app.LLMCall - INFO - initializing google LLM
+2026-12-08 09:46:06 - my_app.LLMCall - INFO - prompting google LLM
+2026-12-08 09:46:07 - my_app.LLMCall - INFO - response received successfully from gemini-3.5-flash-lite
+2026-12-08 09:47:02 - my_app.DocRetrieval - INFO - Fething relevant documents for query: what are the products and services of netflix
+2026-12-08 09:47:02 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:47:02 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:47:02 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:47:02 - my_app.LLMCall - INFO - initializing google LLM
+2026-12-08 09:47:03 - my_app.LLMCall - INFO - prompting google LLM
+2026-12-08 09:47:05 - my_app.LLMCall - INFO - response received successfully from gemini-3.5-flash-lite
+2026-12-08 09:48:13 - my_app.DocRetrieval - INFO - Fething relevant documents for query: how many active users does netflix currently have ?
+2026-12-08 09:48:13 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:48:13 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:48:13 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:48:13 - my_app.LLMCall - INFO - initializing google LLM
+2026-12-08 09:48:13 - my_app.LLMCall - INFO - prompting google LLM
+2026-12-08 09:48:19 - my_app.LLMCall - INFO - response received successfully from gemini-3.5-flash-lite
+2026-12-08 09:50:31 - my_app.DocRetrieval - INFO - Fething relevant documents for query: how many active users does netflix currently have ?
+2026-12-08 09:50:31 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:50:31 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:50:31 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:50:31 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 09:50:31 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 09:50:44 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 09:53:53 - my_app.DocRetrieval - INFO - Fething relevant documents for query: how many active users does netflix currently have ?
+2026-12-08 09:53:54 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:53:54 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:53:54 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:53:54 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 09:53:54 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 09:54:14 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 09:54:52 - my_app.DocRetrieval - INFO - Fething relevant documents for query: how did netflix started
+2026-12-08 09:54:52 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:54:52 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:54:52 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:54:52 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 09:54:53 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 09:55:11 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 09:55:56 - my_app.DocRetrieval - INFO - Fething relevant documents for query: what are the products and services offered by netflix
+2026-12-08 09:55:57 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:55:57 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:55:57 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:55:57 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 09:55:57 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 09:56:16 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 09:57:22 - my_app.DocRetrieval - INFO - Fething relevant documents for query: did netflix face any legal trouble 
+2026-12-08 09:57:22 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:57:22 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:57:22 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:57:22 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 09:57:23 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 09:57:54 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 09:59:05 - my_app.DocRetrieval - INFO - Fething relevant documents for query: from which countries does netflix makes most profits
+2026-12-08 09:59:05 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 09:59:05 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 09:59:05 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 09:59:05 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 09:59:05 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 09:59:26 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 10:00:53 - my_app.FetchWiki - INFO - Initializing Chrome WebDriver
+2026-12-08 10:00:56 - my_app.FetchWiki - INFO - Chrome WebDriver initialized successfully
+2026-12-08 10:00:56 - my_app.FetchWiki - INFO - Opening URL: https://en.wikipedia.org/wiki/PUBG:_Battlegrounds
+2026-12-08 10:01:03 - my_app.FetchWiki - INFO - HTML source extracted successfully
+2026-12-08 10:01:04 - my_app.FetchWiki - INFO - Scraping completed successfully. Extracted 56536 characters.
+2026-12-08 10:01:06 - my_app.FetchWiki - INFO - Chrome WebDriver closed
+2026-12-08 10:01:06 - my_app.FetchWiki - INFO - saving the content in text file
+2026-12-08 10:01:06 - my_app.FetchWiki - INFO - content saved successfully at knowledge_base/scraped_content.txt
+2026-12-08 10:01:06 - my_app.Process - INFO - Starting content cleaning for file knowledge_base/scraped_content.txt
+2026-12-08 10:01:06 - my_app.Process - INFO - File read successfully | total characters: 56536
+2026-12-08 10:01:06 - my_app.Process - INFO - Content cleaning completed | total Characters removed: 2310
+2026-12-08 10:01:06 - my_app.Process - INFO - Processed content saved successfully at knowledge_base/scraped_content.txt
+2026-12-08 10:01:06 - my_app.VectorStore - INFO - Initializing embedding model
+2026-12-08 10:01:06 - my_app.VectorStore - INFO - Embedding model loaded successfully
+2026-12-08 10:01:06 - my_app.VectorStore - INFO - Initializing Chroma vector database
+2026-12-08 10:01:06 - my_app.VectorStore - INFO - Vector database initialized. Collection: wiki_article
+2026-12-08 10:01:06 - my_app.VectorStore - INFO - Found 157 existing documents. Deleting them.
+2026-12-08 10:01:07 - my_app.VectorStore - INFO - Deletion completed. Remaining documents: 0
+2026-12-08 10:01:07 - my_app.VectorStore - INFO - Starting document chunking. Reading file: knowledge_base/scraped_content.txt
+2026-12-08 10:01:07 - my_app.VectorStore - INFO - File read successfully. Total characters: 54226
+2026-12-08 10:01:07 - my_app.VectorStore - INFO - Chunking completed successfully. Total documents: 64
+2026-12-08 10:01:07 - my_app.VectorStore - INFO - Adding documents to Chroma vector database
+2026-12-08 10:01:09 - my_app.VectorStore - INFO - Documents added successfully | total documents in databse: 64
+2026-12-08 10:01:33 - my_app.DocRetrieval - INFO - Fething relevant documents for query: what is PUBG
+2026-12-08 10:01:33 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 10:01:33 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 10:01:33 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 10:01:33 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 10:01:33 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 10:01:50 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 10:02:50 - my_app.DocRetrieval - INFO - Fething relevant documents for query: why is pubg so popular
+2026-12-08 10:02:50 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 10:02:50 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 10:02:50 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 10:02:50 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 10:02:50 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 10:03:17 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 10:04:24 - my_app.DocRetrieval - INFO - Fething relevant documents for query: when was PUBG launched in india
+2026-12-08 10:04:24 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 10:04:24 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 10:04:24 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 10:04:24 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 10:04:24 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 10:04:41 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 10:05:45 - my_app.DocRetrieval - INFO - Fething relevant documents for query: who founded PUBG and where
+2026-12-08 10:05:46 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 10:05:46 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 10:05:46 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 10:05:46 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 10:05:46 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 10:06:00 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 10:07:07 - my_app.DocRetrieval - INFO - Fething relevant documents for query: PUBG is created in which country
+2026-12-08 10:07:07 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 10:07:07 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 10:07:07 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 10:07:07 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 10:07:08 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 10:07:19 - my_app.LLMCall - INFO - response received successfully from ollama
+2026-12-08 10:07:52 - my_app.DocRetrieval - INFO - Fething relevant documents for query: why was PUBG banned in india
+2026-12-08 10:07:52 - my_app.DocRetrieval - INFO - total docs fetched: 4
+2026-12-08 10:07:52 - my_app.LLMCall - INFO - creating the prompt
+2026-12-08 10:07:52 - my_app.LLMCall - INFO - prompt created successfully
+2026-12-08 10:07:52 - my_app.LLMCall - INFO - initializing ollama LLM
+2026-12-08 10:07:53 - my_app.LLMCall - INFO - prompting ollama LLM
+2026-12-08 10:08:23 - my_app.LLMCall - INFO - response received successfully from ollama
